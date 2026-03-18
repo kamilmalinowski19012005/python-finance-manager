@@ -6,8 +6,8 @@
 
 > Python Finance Manager is a project I made in order to learn usage of Python's Tkinter and SQLite. It allows for easy storage of finance information and analysis data through visual graphs .*
 
-![Usage demo](assets/pfm_screenshot1.png)
-![Graph demo](assets/pfm_screenshot2.png)
+![Usage demo](assets/pfm_screenshot1.PNG)
+![Graph demo](assets/pfm_screenshot2.PNG)
 
 ## About the project
 I developed this project after my second semester of college to expand my basic Python skills into building complete, standalone GUI applications. I chose Python for this task because its rich ecosystem allows for rapid development and provides excellent tools for data visualization, making graph generation much more efficient than in lower-level languages like C++.
