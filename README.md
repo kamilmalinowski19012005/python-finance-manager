@@ -13,7 +13,7 @@
 I developed this project after my second semester of college to expand my basic Python skills into building complete, standalone GUI applications. I chose Python for this task because its rich ecosystem allows for rapid development and provides excellent tools for data visualization, making graph generation much more efficient than in lower-level languages like C++.
 
 ## Main function
-* SQLite database with expenses and ther type.
+* SQLite database with expenses and their type.
 * Tkinter GUI, featuring right-click context menus for easy data entry.
 * Data visualisation (built-in pie and line charts).
 * CSV Export.
